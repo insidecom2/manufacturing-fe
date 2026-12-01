@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Magmatech | Store Management",
-  description: "Manage Magmatech products, orders, and store performance.",
+  title: "Manufacturing | Store Management",
+  description: "Manage manufacturing products, orders, and store performance.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

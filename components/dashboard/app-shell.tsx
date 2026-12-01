@@ -36,7 +36,7 @@ function BrandMark({ className = "" }: { className?: string }) {
     >
       <path
         d="M24 2 44 13.2v21.6L24 46 4 34.8V13.2L24 2Z"
-        fill="url(#magmatech-brand)"
+        fill="url(#manufacturing-brand)"
       />
       <path d="m24 9 13.5 7.6v14.8L24 39l-13.5-7.6V16.6L24 9Z" fill="white" />
       <path d="m24 14 9 5.1v9.8L24 34l-9-5.1v-9.8l9-5.1Z" fill="#6027F5" />
@@ -47,7 +47,7 @@ function BrandMark({ className = "" }: { className?: string }) {
       />
       <defs>
         <linearGradient
-          id="magmatech-brand"
+          id="manufacturing-brand"
           x1="4"
           y1="2"
           x2="44"
@@ -85,7 +85,7 @@ function Sidebar({
       >
         <BrandMark className="size-9 shrink-0" />
         <span className="text-[19px] font-bold tracking-[-0.055em] text-[#101322]">
-          Magmatech
+          Manufacturing
         </span>
       </Link>
 
