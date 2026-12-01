@@ -5,7 +5,7 @@ Frontend application built with Next.js. The instructions below run the frontend
 ## Requirements
 
 - Node.js and npm
-- The backend running locally (see [Backend setup](../manufacturing-api/README.md))
+- The backend running locally (see [Backend setup](https://github.com/insidecom2/manufacturing-api/blob/master/README.md))
 
 ## Install and run
 
